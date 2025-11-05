@@ -1,0 +1,39 @@
+name: flutterdsa
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  flutter_native_splash: ^2.4.7
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4   # Required by Hive for file storage
+  fl_chart: ^0.65.0       # For analytics charts
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+
+flutter_native_splash:
+  color: "#E0F7FA"
+  image: assets/logo.png
+  android_12:
+    color: "#E0F7FA"
+    image: assets/logo.png
